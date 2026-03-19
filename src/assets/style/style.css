@@ -1,0 +1,195 @@
+.card-3d {
+  transition: transform 0.5s, box-shadow 0.5s;
+  transform-style: preserve-3d;
+  border-radius:20px;
+}
+
+.card-3d:hover {
+  transform: rotateY(20deg) rotateX(20deg) scale(1.05);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+.btn-custom {
+  background: linear-gradient(45deg, #198754, #20c997);
+  color: white;
+  border: none;
+}
+body {
+  background: linear-gradient(135deg, #d9e1ed, #c8bbde, #ace0d1);
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* HEADING */
+.title {
+  color: white;
+  text-align: center;
+  padding: 40px 0;
+  font-weight: bold;
+}
+
+/* 3D CARD EFFECT */
+.product-card {
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.5s;
+  transform-style: preserve-3d;
+  background: white;
+}
+
+.product-card:hover {
+  transform: rotateY(20deg) rotateX(20deg) scale(1.05);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+/* IMAGE */
+.product-card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+/* BUTTON */
+.btn-buy {
+  background: linear-gradient(45deg, #198754, #20c997);
+  border: none;
+  color: white;
+  width: 100%;
+}
+
+.btn-buy:hover {
+  background: linear-gradient(45deg, #157347, #198754);
+}
+.about-section {
+  background: linear-gradient(135deg, #d9e1ed, #c8bbde, #ace0d1);
+  color: black;
+  padding: 60px 0;
+}
+
+/* TEXT STYLE */
+.about-text h3 {
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.about-text p {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* IMAGE STYLE */
+.about-img img {
+  border-radius: 20px;
+  transition: 0.5s;
+}
+
+/* 3D HOVER EFFECT */
+.about-img img:hover {
+  transform: scale(1.05) rotateY(10deg);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+/* BOX EFFECT */
+.info-box {
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  transition: 0.4s;
+}
+
+.info-box:hover {
+  transform: translateY(-10px);
+  background: rgba(255,255,255,0.2);
+}
+/* GLASS EFFECT */
+.glass-box {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 25px;
+  color: rgb(90, 2, 2);
+
+  /* Glass effect */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  /* Border + shadow */
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+
+  transition: 0.4s;
+}
+
+/* HOVER EFFECT */
+.glass-box:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+}
+/* GLASS FAQ BOX */
+.accordion-item {
+  background: rgba(255,255,255,0.1);
+  border: none;
+  margin-bottom: 15px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  overflow: hidden;
+}
+
+/* BUTTON STYLE */
+.accordion-button {
+  background: transparent;
+  color: white;
+  font-weight: bold;
+}
+
+.accordion-button:not(.collapsed) {
+  background: rgba(255,255,255,0.2);
+  color: #8b2929;
+}
+
+/* BODY */
+.accordion-body {
+  color: #971f1f;
+}
+
+/* HOVER EFFECT */
+.accordion-item:hover {
+  transform: scale(1.02);
+  transition: 0.3s;
+}
+
+/* Mobile view improvements */
+@media (max-width: 576px) {
+  footer {
+    text-align: center;
+  }
+
+  footer .row > div {
+    margin-bottom: 1rem;
+  }
+
+  footer h4,
+  footer h6 {
+    margin-bottom: 8px;
+  }
+
+  footer ul {
+    padding-left: 0;
+  }
+
+  footer ul li {
+    margin-bottom: 6px;
+  }
+
+  footer .d-flex {
+    justify-content: center;
+  }
+
+  footer .fs-5 {
+    font-size: 20px;
+    padding: 6px;
+  }
+
+  footer p {
+    margin-bottom: 6px;
+  }
+}
